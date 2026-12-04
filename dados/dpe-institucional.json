@@ -1,0 +1,265 @@
+{
+  "materia": "DPE Institucional",
+  "bloco": "Institucional 01",
+  "descricao": "Aula 1: Defensoria na CF (arts. 134 e 135, ECs 45/2004, 74/2013 e 80/2014), LC 80/1994, LC 988/2006 (arts. 1º a 9º) e jurisprudência do STF.",
+  "cards": [
+    {
+      "id": "inst01-o01",
+      "tema": "Defensoria na CF",
+      "frente": "A Defensoria Pública é instituição permanente e essencial à função jurisdicional do Estado e é expressão e instrumento do regime democrático.",
+      "verso": "CERTO. Art. 134 caput da CF (redação da EC 80/2014).",
+      "origem": "Institucional 01",
+      "errou": false
+    },
+    {
+      "id": "inst01-o02",
+      "tema": "Defensoria na CF",
+      "frente": "O caput atual do art. 134 da CF e os princípios institucionais do §4º foram inseridos pela EC 45/2004.",
+      "verso": "ERRADO. Foi a EC 80/2014. A EC 45/2004 deu autonomia às Defensorias Estaduais.",
+      "origem": "Institucional 01",
+      "errou": false
+    },
+    {
+      "id": "inst01-o03",
+      "tema": "Defensoria na CF",
+      "frente": "A EC 45/2004 assegurou às Defensorias Estaduais autonomia funcional e administrativa e a iniciativa de sua proposta orçamentária.",
+      "verso": "CERTO. Art. 134 §2º da CF.",
+      "origem": "Institucional 01",
+      "errou": false
+    },
+    {
+      "id": "inst01-o04",
+      "tema": "Defensoria na CF",
+      "frente": "A EC 80/2014 estendeu à DPU e à DPDF a autonomia antes reservada às Defensorias Estaduais.",
+      "verso": "ERRADO. Foi a EC 74/2013 (art. 134 §3º). O STF a declarou constitucional na ADI 5296.",
+      "origem": "Institucional 01",
+      "errou": false
+    },
+    {
+      "id": "inst01-o05",
+      "tema": "Defensoria na CF",
+      "frente": "São princípios institucionais da Defensoria a unidade, a indivisibilidade e a inamovibilidade.",
+      "verso": "ERRADO. O terceiro princípio é a independência funcional. Inamovibilidade é garantia dos membros (art. 134 §1º).",
+      "origem": "Institucional 01",
+      "errou": false
+    },
+    {
+      "id": "inst01-o06",
+      "tema": "Defensoria na CF",
+      "frente": "Os defensores públicos são remunerados por vencimentos acrescidos de vantagens pessoais.",
+      "verso": "ERRADO. São remunerados por subsídio em parcela única (art. 135 c/c art. 39 §4º da CF).",
+      "origem": "Institucional 01",
+      "errou": false
+    },
+    {
+      "id": "inst01-o07",
+      "tema": "Normas gerais e ADCT",
+      "frente": "As normas gerais para a organização das Defensorias Estaduais estão na LC 80/1994.",
+      "verso": "CERTO. A LC 80/1994 foi reformada pela LC 132/2009.",
+      "origem": "Institucional 01",
+      "errou": false
+    },
+    {
+      "id": "inst01-o08",
+      "tema": "Normas gerais e ADCT",
+      "frente": "O art. 98 do ADCT fixou prazo de dez anos para que haja defensores em todas as unidades jurisdicionais.",
+      "verso": "ERRADO. O prazo é de oito anos (EC 80/2014) com prioridade às regiões de maior exclusão social e adensamento populacional.",
+      "origem": "Institucional 01",
+      "errou": false
+    },
+    {
+      "id": "inst01-o09",
+      "tema": "LC 988/2006: origem",
+      "frente": "A LC 988 que organiza a Defensoria de SP foi editada em 9 de janeiro de 2006.",
+      "verso": "CERTO.",
+      "origem": "Institucional 01",
+      "errou": false
+    },
+    {
+      "id": "inst01-o10",
+      "tema": "LC 988/2006: origem",
+      "frente": "A Defensoria Pública está prevista nos arts. 103 e 104 da Constituição do Estado de São Paulo.",
+      "verso": "CERTO. A LC 988 cita esses artigos em seu art. 1º.",
+      "origem": "Institucional 01",
+      "errou": false
+    },
+    {
+      "id": "inst01-o11",
+      "tema": "LC 988/2006: origem",
+      "frente": "Antes da LC 988/2006 a assistência judiciária em SP era prestada pela Procuradoria de Assistência Judiciária (PAJ) da Procuradoria Geral do Estado.",
+      "verso": "CERTO.",
+      "origem": "Institucional 01",
+      "errou": false
+    },
+    {
+      "id": "inst01-o12",
+      "tema": "Finalidade e atribuições (LC 988)",
+      "frente": "Segundo a LC 988 a finalidade da Defensoria é a tutela jurídica integral e gratuita dos necessitados apenas no âmbito judicial e individual.",
+      "verso": "ERRADO. A tutela é individual e coletiva, judicial e extrajudicial (art. 2º).",
+      "origem": "Institucional 01",
+      "errou": false
+    },
+    {
+      "id": "inst01-o13",
+      "tema": "Finalidade e atribuições (LC 988)",
+      "frente": "São fundamentos de atuação da Defensoria de SP a prevenção de conflitos, a erradicação da pobreza e da marginalidade e a redução das desigualdades sociais e regionais.",
+      "verso": "CERTO. Art. 3º da LC 988.",
+      "origem": "Institucional 01",
+      "errou": false
+    },
+    {
+      "id": "inst01-o14",
+      "tema": "Finalidade e atribuições (LC 988)",
+      "frente": "O rol de atribuições institucionais do art. 5º da LC 988 é taxativo.",
+      "verso": "ERRADO. É exemplificativo: o caput diz \"dentre outras\".",
+      "origem": "Institucional 01",
+      "errou": false
+    },
+    {
+      "id": "inst01-o15",
+      "tema": "Finalidade e atribuições (LC 988)",
+      "frente": "Após a LC 1.434/2025 a Defensoria deve promover prioritariamente a solução extrajudicial dos litígios por mediação, conciliação, arbitragem e outras técnicas.",
+      "verso": "CERTO. Art. 5º VI \"a\". A redação antiga falava só em mediação e conciliação.",
+      "origem": "Institucional 01",
+      "errou": false
+    },
+    {
+      "id": "inst01-o16",
+      "tema": "Finalidade e atribuições (LC 988)",
+      "frente": "A atuação da Defensoria de SP nos sistemas internacionais de proteção dos direitos humanos depende de autorização do Itamaraty.",
+      "verso": "ERRADO. É atribuição própria e sem condicionante (art. 5º VI \"b\").",
+      "origem": "Institucional 01",
+      "errou": false
+    },
+    {
+      "id": "inst01-o17",
+      "tema": "Finalidade e atribuições (LC 988)",
+      "frente": "A tutela do meio ambiente é atribuição institucional da Defensoria de SP.",
+      "verso": "CERTO. Art. 5º VI \"e\".",
+      "origem": "Institucional 01",
+      "errou": false
+    },
+    {
+      "id": "inst01-o18",
+      "tema": "Finalidade e atribuições (LC 988)",
+      "frente": "A atuação da Defensoria em delegacias, presídios e unidades de internação depende de requisição judicial.",
+      "verso": "ERRADO. É atribuição institucional direta (art. 5º VII).",
+      "origem": "Institucional 01",
+      "errou": false
+    },
+    {
+      "id": "inst01-o19",
+      "tema": "Direitos dos assistidos (LC 988)",
+      "frente": "As pessoas que buscam atendimento na Defensoria têm direito à informação, à qualidade na execução das funções e à participação.",
+      "verso": "CERTO. Art. 6º caput da LC 988.",
+      "origem": "Institucional 01",
+      "errou": false
+    },
+    {
+      "id": "inst01-o20",
+      "tema": "Direitos dos assistidos (LC 988)",
+      "frente": "O direito à informação do assistido abrange as decisões e seus fundamentos, salvo os votos divergentes.",
+      "verso": "ERRADO. Inclui expressamente os votos divergentes (art. 6º §1º).",
+      "origem": "Institucional 01",
+      "errou": false
+    },
+    {
+      "id": "inst01-o21",
+      "tema": "Direitos dos assistidos (LC 988)",
+      "frente": "O atendimento observa a ordem de chegada com prioridade a idosos, gestantes, doentes e pessoas com deficiência.",
+      "verso": "CERTO. Art. 6º §2º.",
+      "origem": "Institucional 01",
+      "errou": false
+    },
+    {
+      "id": "inst01-o22",
+      "tema": "Direitos dos assistidos (LC 988)",
+      "frente": "O direito de participação é exercido exclusivamente perante o Conselho Superior da Defensoria.",
+      "verso": "ERRADO. É exercido pela Conferência Estadual, pré-conferências regionais, Plano Anual de Atuação e Ouvidoria-Geral (art. 6º §3º – \"COPO\").",
+      "origem": "Institucional 01",
+      "errou": false
+    },
+    {
+      "id": "inst01-o23",
+      "tema": "Direitos dos assistidos (LC 988)",
+      "frente": "O inciso IX do §2º do art. 6º da LC 988 foi vetado.",
+      "verso": "CERTO.",
+      "origem": "Institucional 01",
+      "errou": false
+    },
+    {
+      "id": "inst01-o24",
+      "tema": "Autonomia e orçamento (LC 988)",
+      "frente": "A Defensoria de SP tem autonomia funcional e administrativa e a iniciativa de sua proposta orçamentária nos limites da LDO.",
+      "verso": "CERTO. Art. 7º da LC 988.",
+      "origem": "Institucional 01",
+      "errou": false
+    },
+    {
+      "id": "inst01-o25",
+      "tema": "Autonomia e orçamento (LC 988)",
+      "frente": "Os honorários advocatícios das ações em que a Defensoria atua e os recursos do Fundo de Assistência Judiciária são receitas da instituição.",
+      "verso": "CERTO. Art. 8º II e III da LC 988.",
+      "origem": "Institucional 01",
+      "errou": false
+    },
+    {
+      "id": "inst01-o26",
+      "tema": "Autonomia e orçamento (LC 988)",
+      "frente": "Custas judiciais e multas processuais constam do rol de receitas do art. 8º da LC 988.",
+      "verso": "ERRADO. O rol traz: Tesouro, FAJ, honorários, convênios, rendas patrimoniais, subvenções e doações, outras previstas em lei.",
+      "origem": "Institucional 01",
+      "errou": false
+    },
+    {
+      "id": "inst01-o27",
+      "tema": "Autonomia e orçamento (LC 988)",
+      "frente": "Os recursos orçamentários da Defensoria são repassados em duodécimos até o dia 20 de cada mês, exceto os créditos suplementares e especiais.",
+      "verso": "ERRADO. Os créditos suplementares e especiais também entram (art. 9º §1º e art. 168 da CF).",
+      "origem": "Institucional 01",
+      "errou": false
+    },
+    {
+      "id": "inst01-o28",
+      "tema": "Autonomia e orçamento (LC 988)",
+      "frente": "A fiscalização contábil, financeira, orçamentária, operacional e patrimonial da Defensoria cabe ao controle interno e ao controle externo da ALESP com auxílio do Tribunal de Contas.",
+      "verso": "CERTO. Art. 9º §2º.",
+      "origem": "Institucional 01",
+      "errou": false
+    },
+    {
+      "id": "inst01-o29",
+      "tema": "Jurisprudência do STF",
+      "frente": "Segundo o STF é constitucional lei estadual que imponha à Defensoria convênio obrigatório e exclusivo com a OAB.",
+      "verso": "ERRADO. É inconstitucional (ADI 4163 – caso de SP). O convênio é faculdade da Defensoria.",
+      "origem": "Institucional 01",
+      "errou": false
+    },
+    {
+      "id": "inst01-o30",
+      "tema": "Jurisprudência do STF",
+      "frente": "São devidos honorários sucumbenciais à Defensoria mesmo quando ela litiga contra o ente público que a integra.",
+      "verso": "CERTO. STF Tema 1002 (RE 1.140.005) – superou a Súmula 421 do STJ.",
+      "origem": "Institucional 01",
+      "errou": false
+    },
+    {
+      "id": "inst01-o31",
+      "tema": "Jurisprudência do STF",
+      "frente": "Os honorários sucumbenciais recebidos pela Defensoria podem ser rateados entre os defensores.",
+      "verso": "ERRADO. Pertencem à instituição e vão para seu aparelhamento, vedado o rateio entre membros (Tema 1002).",
+      "origem": "Institucional 01",
+      "errou": false
+    },
+    {
+      "id": "inst01-o32",
+      "tema": "Defensoria na CF",
+      "frente": "A inamovibilidade é garantia constitucional assegurada aos defensores públicos.",
+      "verso": "CERTO. Art. 134 §1º da CF. Atenção: é garantia, não princípio institucional.",
+      "origem": "Institucional 01",
+      "errou": false
+    }
+  ],
+  "discursivas": [],
+  "oral": []
+}
